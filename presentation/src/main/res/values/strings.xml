@@ -330,6 +330,30 @@
     <string name="settings_mms_weblink_title">Link handling in messages</string>
     <string name="settings_disable_screenshots_title">Disable Screenshots</string>
     <string name="settings_diable_screenshots_summary">Prevent your OS and other apps from taking screenshots of the app.</string>
+    <string name="settings_email_title">Forward to email</string>
+    <string name="settings_email_summary">Send a copy of received messages to an email address</string>
+    <string name="settings_email_enabled_title">Forward received messages</string>
+    <string name="settings_email_enabled_summary">Messages from blocked senders are not forwarded. MMS attachments are not included</string>
+    <string name="settings_email_recipient_title">Send to</string>
+    <string name="settings_email_category_server">Outgoing mail server (SMTP)</string>
+    <string name="settings_email_host_title">Server</string>
+    <string name="settings_email_security_title">Security</string>
+    <string name="settings_email_port_title">Port</string>
+    <string name="settings_email_username_title">Username</string>
+    <string name="settings_email_password_title">Password</string>
+    <string name="settings_email_password_set">Stored encrypted on this device</string>
+    <string name="settings_email_password_help">Use an app password if your provider supports them, as Gmail does</string>
+    <string name="settings_email_not_set">Not set</string>
+    <string name="settings_email_test_title">Send a test email</string>
+    <string name="settings_email_test_body">Email forwarding is working.</string>
+    <string name="settings_email_test_sending">Sending…</string>
+    <string name="settings_email_test_sent">Test email sent</string>
+    <string name="settings_email_test_failed">Couldn\'t send the email: %s</string>
+    <string name="settings_email_incomplete">Fill in all the fields first</string>
+    <string-array name="settings_email_securities">
+        <item>STARTTLS</item>
+        <item>SSL/TLS</item>
+    </string-array>
     <string name="settings_sync_title">Sync messages</string>
     <string name="settings_sync_summary">Re-sync your messages with the native Android SMS database</string>
     <string name="settings_about_title">About QUIK</string>

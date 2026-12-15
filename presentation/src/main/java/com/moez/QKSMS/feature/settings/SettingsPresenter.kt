@@ -214,6 +214,8 @@ class SettingsPresenter @Inject constructor(
 
                         R.id.messsageLinkHandling -> view.showMessageLinkHandlingDialogPicker()
 
+                        R.id.emailForwarding -> view.showEmailForwarding()
+
                         R.id.disableScreenshots -> prefs.disableScreenshots.set(!prefs.disableScreenshots.get())
 
                         R.id.sync -> syncMessages.execute(Unit)

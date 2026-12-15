@@ -94,6 +94,14 @@ android {
     lint {
         abortOnError false
     }
+
+    packagingOptions {
+        resources {
+            // Included in both android-mail and android-activation
+            excludes += ['META-INF/LICENSE.md', 'META-INF/NOTICE.md']
+        }
+    }
+
     namespace 'dev.octoshrimpy.quik'
     buildFeatures {
         buildConfig true

@@ -107,6 +107,10 @@ class ReceiveSmsWorker(appContext: Context, workerParams: WorkerParameters)
             return Result.failure(inputData)
         }
 
+        // forward by email
+        if (prefs.emailForwarding.get())
+            ForwardEmailWorker.enqueue(applicationContext, message.id)
+
         // unarchive conversation if necessary
         if (conversation.archived) {
             Timber.v("conversation unarchived")

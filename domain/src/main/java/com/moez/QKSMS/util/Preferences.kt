@@ -84,6 +84,9 @@ class Preferences @Inject constructor(
         const val MESSAGE_LINK_HANDLING_BLOCK = 0
         const val MESSAGE_LINK_HANDLING_ALLOW = 1
         const val MESSAGE_LINK_HANDLING_ASK = 2
+
+        const val EMAIL_SECURITY_STARTTLS = 0
+        const val EMAIL_SECURITY_TLS = 1
     }
 
     // Internal
@@ -138,6 +141,15 @@ class Preferences @Inject constructor(
     val unreadAtTop = rxPrefs.getBoolean("unreadAtTop", false)
 
     val autoDeduplicate = rxPrefs.getBoolean("autoDeduplicateMessages", false)
+
+    val emailForwarding = rxPrefs.getBoolean("emailForwarding", false)
+    val emailRecipient = rxPrefs.getString("emailRecipient", "")
+    val emailHost = rxPrefs.getString("emailHost", "")
+    val emailPort = rxPrefs.getInteger("emailPort", 587)
+    val emailSecurity = rxPrefs.getInteger("emailSecurity", EMAIL_SECURITY_STARTTLS)
+    val emailUsername = rxPrefs.getString("emailUsername", "")
+    // Encrypted, use EmailRepository to read or change it
+    val emailPassword = rxPrefs.getString("emailPassword", "")
 
     init {
         // Migrate from old night mode preference to new one, now that we support android Q night mode

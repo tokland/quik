@@ -206,6 +206,10 @@ class ReceiveMmsWorker(appContext: Context, workerParams: WorkerParameters)
                             return Result.success(inputData)
                         }
 
+                        // forward by email
+                        if (prefs.emailForwarding.get())
+                            ForwardEmailWorker.enqueue(applicationContext, message.id)
+
                         // unarchive conversation if necessary
                         if (conversation.archived)
                             conversationRepo.markUnarchived(listOf(conversation.id))

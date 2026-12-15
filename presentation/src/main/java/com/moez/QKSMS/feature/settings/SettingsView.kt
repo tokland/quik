@@ -43,6 +43,7 @@ interface SettingsView : QkViewContract<SettingsState> {
     fun showMmsSizePicker()
     fun showMessageLinkHandlingDialogPicker()
     fun showSwipeActions()
+    fun showEmailForwarding()
     fun showThemePicker()
     fun showAbout()
 }

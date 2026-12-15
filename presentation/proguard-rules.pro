@@ -30,6 +30,17 @@
 # OkHttp platform used only on JVM and when Conscrypt dependency is available.
 -dontwarn okhttp3.internal.platform.ConscryptPlatform
 
+# javamail
+# Providers and content handlers are loaded by name, from files in META-INF
+-keep class com.sun.mail.** { *; }
+-keep class javax.mail.** { *; }
+-keep class com.sun.activation.** { *; }
+-keep class javax.activation.** { *; }
+-dontwarn com.sun.mail.**
+-dontwarn javax.mail.**
+-dontwarn com.sun.activation.**
+-dontwarn javax.activation.**
+
 # moshi
 # JSR 305 annotations are for embedding nullability information.
 -dontwarn javax.annotation.**

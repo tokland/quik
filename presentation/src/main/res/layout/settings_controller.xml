@@ -222,6 +222,14 @@
             tools:summary="100KB" />
 
         <dev.octoshrimpy.quik.common.widget.PreferenceView
+            android:id="@+id/emailForwarding"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:icon="@drawable/ic_forward_black_24dp"
+            app:summary="@string/settings_email_summary"
+            app:title="@string/settings_email_title" />
+
+        <dev.octoshrimpy.quik.common.widget.PreferenceView
             android:id="@+id/disableScreenshots"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
